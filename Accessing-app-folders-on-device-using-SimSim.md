@@ -1,6 +1,6 @@
-1. Add [GCDWebServer](https://github.com/swisspol/GCDWebServer) and GCDWebDAVServer to your project.
+* Add [GCDWebServer](https://github.com/swisspol/GCDWebServer) and GCDWebDAVServer to your project.
 
-2. Start GCDWebDAVServer in your application:
+* Start GCDWebDAVServer in your application:
 
 ```
 NSArray *paths = NSSearchPathForDirectoriesInDomains(NSApplicationSupportDirectory, NSUserDomainMask, YES);
@@ -13,7 +13,9 @@ server.allowHiddenItems = YES;
 
 ```
 
-3. Create file com.dsmelov.devices.plist in your ~/Library/Preferences folder. It should contain parameters required to access WEBDAV server on your device (name and url):
+* Write down your device IP address.
+
+* Create file com.dsmelov.devices.plist in your ~/Library/Preferences folder. It should contain parameters required to access WEBDAV server on your device (name and url):
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -24,7 +26,7 @@ server.allowHiddenItems = YES;
     <array>
     <dict>
         <key>name</key>
-        <string>iPad device</string>
+        <string>iPad2</string>
         <key>url</key>
         <string>http://:@YOUR_DEVICE_IP:8082</string>
     </dict>
@@ -34,4 +36,6 @@ server.allowHiddenItems = YES;
 
 ```
 
+* Run your application on device.
 
+* Open your app folders from SimSim.
