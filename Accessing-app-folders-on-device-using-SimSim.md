@@ -1,6 +1,6 @@
 * Add [GCDWebServer](https://github.com/swisspol/GCDWebServer) and GCDWebDAVServer to your project.
 
-* Start GCDWebDAVServer in your application:
+* Add GCDWebDAVServer initialization to your application:
 
 ```
 NSArray *paths = NSSearchPathForDirectoriesInDomains(NSApplicationSupportDirectory, NSUserDomainMask, YES);
@@ -36,6 +36,6 @@ server.allowHiddenItems = YES;
 
 ```
 
-* Run your application on device.
+* Run your application on device to start server.
 
 * Open your app folders from SimSim.
